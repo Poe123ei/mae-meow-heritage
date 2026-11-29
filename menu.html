@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Menu | Mae Meow Thai Noodle Shop</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom Tailwind Colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        green: "#263A2D",
+                        cream: "#F5EFE3",
+                        wood: "#A87545",
+                        beige: "#D6B98C",
+                        dark: "#35372F"
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-white text-dark">
+
+    <!-- HEADER -->
+    <header class="w-full">
+
+        <!-- Shop Name -->
+        <div class="bg-green text-center py-8 px-4">
+
+            <h1 class="text-3xl md:text-4xl font-bold text-cream">
+                Mae Meow Thai Noodle Shop
+            </h1>
+
+            <p class="text-beige mt-2 text-sm md:text-base">
+                Traditional Thai Noodles • Local Food Knowledge
+            </p>
+
+        </div>
+
+        <!-- NAVIGATION BAR -->
+        <nav class="bg-wood text-white">
+
+            <div class="max-w-7xl mx-auto px-4">
+
+                <div class="flex justify-between items-center py-4">
+
+                    <!-- Mobile Menu Button -->
+                    <button
+                        id="menuBtn"
+                        class="md:hidden text-2xl"
+                        aria-expanded="false"
+                        aria-controls="mobileMenu"
+                        aria-label="Toggle navigation menu">
+
+                        ☰
+
+                    </button>
+
+                    <!-- Desktop Navigation -->
+                    <div class="hidden md:flex justify-center items-center gap-6 lg:gap-8 w-full">
+
+                        <a href="index.html" class="hover:text-cream transition">
+                            Home
+                        </a>
+
+                        <a href="about.html" class="hover:text-cream transition">
+                            About Us
+                        </a>
+
+                        <a href="menu.html" class="text-cream font-semibold underline underline-offset-8" aria-current="page">
+                            Our Menu
+                        </a>
+
+                        <a href="ingredients.html" class="hover:text-cream transition">
+                            Ingredients
+                        </a>
+
+                        <a href="knowledge.html" class="hover:text-cream transition">
+                            Our Knowledge
+                        </a>
+
+                        <a href="contact.html" class="hover:text-cream transition">
+                            Contact
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- Mobile Navigation -->
+                <div id="mobileMenu" class="hidden md:hidden pb-5">
+
+                    <div class="flex flex-col gap-4">
+
+                        <a href="index.html" class="hover:text-beige transition">
+                            Home
+                        </a>
+
+                        <a href="about.html" class="hover:text-beige transition">
+                            About Us
+                        </a>
+
+                        <a href="menu.html" class="text-cream font-semibold" aria-current="page">
+                            Our Menu
+                        </a>
+
+                        <a href="ingredients.html" class="hover:text-beige transition">
+                            Ingredients
+                        </a>
+
+                        <a href="knowledge.html" class="hover:text-beige transition">
+                            Our Knowledge
+                        </a>
+
+                        <a href="contact.html" class="hover:text-beige transition">
+                            Contact
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="relative h-[320px] md:h-[400px] w-full overflow-hidden">
+
+            <img
+                src="./noodle.jpg"
+                alt="A bowl of Thai noodles from Mae Meow"
+                class="absolute inset-0 w-full h-full object-cover object-center">
+
+            <!-- Dark Overlay -->
+            <div class="absolute inset-0 bg-black/50"></div>
+
+            <!-- Hero Content -->
+            <div class="relative z-10 h-full flex items-center justify-center text-center px-6">
+
+                <div class="max-w-3xl">
+
+                    <p class="text-beige uppercase tracking-[0.25em] text-sm md:text-base mb-4">
+                        Taste of Mae Meow
+                    </p>
+
+                    <h2 class="text-4xl md:text-6xl font-bold text-cream leading-tight">
+                        Our Menu
+                    </h2>
+
+                    <p class="text-white text-base md:text-lg mt-5">
+                        Traditional Thai noodles and desserts,
+                        made with the owner's cooking knowledge.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- HOW TO ORDER -->
+        <section class="bg-cream py-16 px-4 md:px-8">
+
+            <div class="max-w-6xl mx-auto">
+
+                <div class="text-center mb-10">
+
+                    <p class="text-wood uppercase tracking-widest text-sm font-semibold mb-3">
+                        Build Your Bowl
+                    </p>
+
+                    <h2 class="text-3xl md:text-4xl font-bold text-green">
+                        How to Order
+                    </h2>
+
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                    <!-- Step 1 -->
+                    <div class="bg-white rounded-xl p-7 text-center shadow-sm">
+
+                        <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-green text-cream flex items-center justify-center text-xl font-bold">
+                            1
+                        </div>
+
+                        <h3 class="text-xl font-bold text-green mb-3">
+                            Choose Your Soup
+                        </h3>
+
+                        <p class="text-gray-600 text-sm leading-6">
+                            Black soup or clear soup.
+                        </p>
+
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="bg-white rounded-xl p-7 text-center shadow-sm">
+
+                        <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-green text-cream flex items-center justify-center text-xl font-bold">
+                            2
+                        </div>
+
+                        <h3 class="text-xl font-bold text-green mb-3">
+                            Choose Your Noodles
+                        </h3>
+
+                        <!-- TODO: confirm the noodle types with the shop owner -->
+                        <p class="text-gray-600 text-sm leading-6">
+                            Thin rice noodles, wide rice noodles,
+                            glass noodles, or egg noodles.
+                        </p>
+
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="bg-white rounded-xl p-7 text-center shadow-sm">
+
+                        <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-green text-cream flex items-center justify-center text-xl font-bold">
+                            3
+                        </div>
+
+                        <h3 class="text-xl font-bold text-green mb-3">
+                            Enjoy Your Bowl
+                        </h3>
+
+                        <p class="text-gray-600 text-sm leading-6">
+                            Add your own seasoning from the table
+                            to match your taste.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MENU ITEMS -->
+        <section class="bg-white py-16 px-4 md:px-8">
+
+            <div class="max-w-6xl mx-auto">
+
+                <!-- Section Heading -->
+                <div class="text-center mb-10">
+
+                    <p class="text-wood uppercase tracking-widest text-sm font-semibold mb-3">
+                        What We Serve
+                    </p>
+
+                    <h2 class="text-3xl md:text-4xl font-bold text-green">
+                        Menu Items
+                    </h2>
+
+                </div>
+
+                <!-- Category Filter Buttons -->
+                <div class="flex flex-wrap justify-center gap-3 mb-10" role="group" aria-label="Filter menu by category">
+
+                    <button
+                        class="filter-btn bg-green text-cream px-6 py-2 rounded-full transition"
+                        data-filter="all"
+                        aria-pressed="true">
+                        All
+                    </button>
+
+                    <button
+                        class="filter-btn bg-cream text-green px-6 py-2 rounded-full hover:bg-beige transition"
+                        data-filter="noodles"
+                        aria-pressed="false">
+                        Noodles
+                    </button>
+
+                    <button
+                        class="filter-btn bg-cream text-green px-6 py-2 rounded-full hover:bg-beige transition"
+                        data-filter="dessert"
+                        aria-pressed="false">
+                        Dessert
+                    </button>
+
+                </div>
+
+                <!-- Menu Cards -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                    <!-- Item 1 -->
+                    <article class="menu-item bg-cream rounded-xl shadow-md overflow-hidden hover:shadow-lg transition" data-category="noodles">
+
+                        <img
+                            src="./black.jpg"
+                            alt="Thai noodles with black soup"
+                            class="w-full h-60 object-cover">
+
+                        <div class="p-6">
+
+                            <p class="text-wood uppercase tracking-widest text-xs font-semibold mb-2">
+                                Noodles
+                            </p>
+
+                            <div class="flex justify-between items-start gap-4 mb-3">
+
+                                <h3 class="text-xl font-bold text-green">
+                                    Thai Noodles with Black Soup
+                                </h3>
+
+                                <!-- TODO: add the real price from the shop -->
+                                <span class="shrink-0 bg-green text-cream text-sm font-semibold px-3 py-1 rounded-full">
+                                    ฿ —
+                                </span>
+
+                            </div>
+
+                            <p class="text-gray-600 text-sm leading-6">
+                                A comforting bowl of Thai noodles served
+                                with rich, dark, slow-cooked soup.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Item 2 -->
+                    <article class="menu-item bg-cream rounded-xl shadow-md overflow-hidden hover:shadow-lg transition" data-category="noodles">
+
+                        <img
+                            src="./clean.jpg"
+                            alt="Thai noodles with clear soup"
+                            class="w-full h-60 object-cover">
+
+                        <div class="p-6">
+
+                            <p class="text-wood uppercase tracking-widest text-xs font-semibold mb-2">
+                                Noodles
+                            </p>
+
+                            <div class="flex justify-between items-start gap-4 mb-3">
+
+                                <h3 class="text-xl font-bold text-green">
+                                    Thai Noodles with Clear Soup
+                                </h3>
+
+                                <!-- TODO: add the real price from the shop -->
+                                <span class="shrink-0 bg-green text-cream text-sm font-semibold px-3 py-1 rounded-full">
+                                    ฿ —
+                                </span>
+
+                            </div>
+
+                            <p class="text-gray-600 text-sm leading-6">
+                                Thai noodles in a light, clear soup.
+                                A good choice for anyone who prefers
+                                it over black soup.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Item 3 -->
+                    <article class="menu-item bg-cream rounded-xl shadow-md overflow-hidden hover:shadow-lg transition" data-category="dessert">
+
+                        <img
+                            src="./dessert.jpg"
+                            alt="Khanom thuai, a traditional Thai coconut dessert in small cups"
+                            class="w-full h-60 object-cover">
+
+                        <div class="p-6">
+
+                            <p class="text-wood uppercase tracking-widest text-xs font-semibold mb-2">
+                                Dessert
+                            </p>
+
+                            <div class="flex justify-between items-start gap-4 mb-3">
+
+                                <h3 class="text-xl font-bold text-green">
+                                    Khanom Thuai
+                                </h3>
+
+                                <!-- TODO: add the real price from the shop -->
+                                <span class="shrink-0 bg-green text-cream text-sm font-semibold px-3 py-1 rounded-full">
+                                    ฿ —
+                                </span>
+
+                            </div>
+
+                            <p class="text-gray-600 text-sm leading-6">
+                                A traditional Thai dessert with a place
+                                in local food culture.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CALL TO ACTION -->
+        <section class="bg-green py-16 px-4">
+
+            <div class="max-w-4xl mx-auto text-center">
+
+                <p class="text-beige uppercase tracking-widest text-sm mb-4">
+                    Behind Every Bowl
+                </p>
+
+                <h2 class="text-3xl md:text-4xl font-bold text-cream mb-5">
+                    Discover Our Ingredients
+                </h2>
+
+                <p class="text-cream/80 leading-7 max-w-2xl mx-auto mb-8">
+                    Learn about the ingredients that give our
+                    noodles and soups their flavor.
+                </p>
+
+                <a href="ingredients.html"
+                    class="inline-block bg-beige text-green font-semibold px-8 py-3 rounded-full hover:bg-cream transition">
+
+                    Explore Ingredients →
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="bg-[#1C2B21] text-cream py-10 px-4">
+
+        <div class="max-w-6xl mx-auto">
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+
+                <!-- Shop Information -->
+                <div>
+                    <h2 class="text-xl font-bold mb-3">
+                        Mae Meow Thai Noodle Shop
+                    </h2>
+
+                    <p class="text-beige text-sm leading-6">
+                        Preserving Local Food Knowledge
+                        and Traditional Flavors.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="font-bold mb-3">
+                        Quick Links
+                    </h3>
+
+                    <div class="flex flex-col gap-2 text-sm text-beige">
+
+                        <a href="about.html" class="hover:text-white">About Us</a>
+                        <a href="menu.html" class="hover:text-white">Our Menu</a>
+                        <a href="ingredients.html" class="hover:text-white">Ingredients</a>
+                        <a href="knowledge.html" class="hover:text-white">Our Knowledge</a>
+
+                    </div>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h3 class="font-bold mb-3">
+                        Visit Our Shop
+                    </h3>
+
+                    <p class="text-beige text-sm leading-6">
+                        338/25 Muak Lek,<br>
+                        Muak Lek District,<br>
+                        Saraburi 18180, Thailand
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="border-t border-beige/30 mt-8 pt-6 text-center">
+
+                <p class="text-beige text-xs">
+                    © 2026 Mae Meow Thai Noodle Shop.
+                    All rights reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="src/script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ingredients | Mae Meow Thai Noodle Shop</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom Tailwind Colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        green: "#263A2D",
+                        cream: "#F5EFE3",
+                        wood: "#A87545",
+                        beige: "#D6B98C",
+                        dark: "#35372F"
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-white text-dark">
+
+    <!-- HEADER -->
+    <header class="w-full">
+
+        <!-- Shop Name -->
+        <div class="bg-green text-center py-8 px-4">
+
+            <h1 class="text-3xl md:text-4xl font-bold text-cream">
+                Mae Meow Thai Noodle Shop
+            </h1>
+
+            <p class="text-beige mt-2 text-sm md:text-base">
+                Traditional Thai Noodles • Local Food Knowledge
+            </p>
+
+        </div>
+
+        <!-- NAVIGATION BAR -->
+        <nav class="bg-wood text-white">
+
+            <div class="max-w-7xl mx-auto px-4">
+
+                <div class="flex justify-between items-center py-4">
+
+                    <!-- Mobile Menu Button -->
+                    <button
+                        id="menuBtn"
+                        class="md:hidden text-2xl"
+                        aria-expanded="false"
+                        aria-controls="mobileMenu"
+                        aria-label="Toggle navigation menu">
+
+                        ☰
+
+                    </button>
+
+                    <!-- Desktop Navigation -->
+                    <div class="hidden md:flex justify-center items-center gap-6 lg:gap-8 w-full">
+
+                        <a href="index.html" class="hover:text-cream transition">
+                            Home
+                        </a>
+
+                        <a href="about.html" class="hover:text-cream transition">
+                            About Us
+                        </a>
+
+                        <a href="menu.html" class="hover:text-cream transition">
+                            Our Menu
+                        </a>
+
+                        <a href="ingredients.html" class="text-cream font-semibold underline underline-offset-8" aria-current="page">
+                            Ingredients
+                        </a>
+
+                        <a href="knowledge.html" class="hover:text-cream transition">
+                            Our Knowledge
+                        </a>
+
+                        <a href="contact.html" class="hover:text-cream transition">
+                            Contact
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- Mobile Navigation -->
+                <div id="mobileMenu" class="hidden md:hidden pb-5">
+
+                    <div class="flex flex-col gap-4">
+
+                        <a href="index.html" class="hover:text-beige transition">
+                            Home
+                        </a>
+
+                        <a href="about.html" class="hover:text-beige transition">
+                            About Us
+                        </a>
+
+                        <a href="menu.html" class="hover:text-beige transition">
+                            Our Menu
+                        </a>
+
+                        <a href="ingredients.html" class="text-cream font-semibold" aria-current="page">
+                            Ingredients
+                        </a>
+
+                        <a href="knowledge.html" class="hover:text-beige transition">
+                            Our Knowledge
+                        </a>
+
+                        <a href="contact.html" class="hover:text-beige transition">
+                            Contact
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="relative h-[320px] md:h-[400px] w-full overflow-hidden">
+
+            <img
+                src="./black.jpg"
+                alt="A bowl of black soup noodles showing its ingredients"
+                class="absolute inset-0 w-full h-full object-cover object-center">
+
+            <!-- Dark Overlay -->
+            <div class="absolute inset-0 bg-black/50"></div>
+
+            <!-- Hero Content -->
+            <div class="relative z-10 h-full flex items-center justify-center text-center px-6">
+
+                <div class="max-w-3xl">
+
+                    <p class="text-beige uppercase tracking-[0.25em] text-sm md:text-base mb-4">
+                        What Goes Into Every Bowl
+                    </p>
+
+                    <h2 class="text-4xl md:text-6xl font-bold text-cream leading-tight">
+                        Our Ingredients
+                    </h2>
+
+                    <p class="text-white text-base md:text-lg mt-5">
+                        The noodles, soup, herbs and seasonings
+                        that give Mae Meow its flavor.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INTRODUCTION -->
+        <section class="bg-cream py-16 px-4 md:px-8">
+
+            <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+
+                <div>
+
+                    <p class="text-wood uppercase tracking-widest text-sm font-semibold mb-3">
+                        Simple and Fresh
+                    </p>
+
+                    <h2 class="text-3xl md:text-4xl font-bold text-green mb-6">
+                        Good Food Starts with Good Ingredients
+                    </h2>
+
+                    <!-- TODO: replace with the owner's own words from the interview -->
+                    <p class="text-dark leading-8 mb-5">
+                        Each bowl at Mae Meow is made from a few
+                        main ingredients: noodles, a slow-cooked
+                        soup, meat, fresh vegetables and herbs.
+                    </p>
+
+                    <p class="text-dark leading-8">
+                        On this page you can learn what each
+                        ingredient is and what it adds to the dish.
+                    </p>
+
+                </div>
+
+                <div>
+                    <img
+                        src="./clean.jpg"
+                        alt="A bowl of clear soup noodles"
+                        class="w-full h-[280px] md:h-[360px] object-cover rounded-2xl shadow-lg">
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INGREDIENT GROUPS -->
+        <!-- TODO: confirm every ingredient below with the shop owner before publishing -->
+        <section class="bg-white py-16 px-4 md:px-8">
+
+            <div class="max-w-6xl mx-auto">
+
+                <div class="text-center mb-12">
+
+                    <p class="text-wood uppercase tracking-widest text-sm font-semibold mb-3">
+                        Inside the Bowl
+                    </p>
+
+                    <h2 class="text-3xl md:text-4xl font-bold text-green">
+                        Main Ingredients
+                    </h2>
+
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                    <!-- Noodles -->
+                    <article class="bg-cream rounded-xl p-7 hover:shadow-lg transition">
+
+                        <div class="text-4xl mb-4" aria-hidden="true">🍜</div>
+
+                        <h3 class="text-xl font-bold text-green mb-3">
+                            Noodles
+                        </h3>
+
+                        <p class="text-gray-600 text-sm leading-6 mb-4">
+                            The base of every bowl. Customers choose
+                            the noodle type they like.
+                        </p>
+
+                        <ul class="text-sm text-dark space-y-1 list-disc list-inside">
+                            <li>Thin rice noodles</li>
+                            <li>Wide rice noodles</li>
+                            <li>Glass noodles</li>
+                            <li>Egg noodles</li>
+                        </ul>
+
+                    </article>
+
+                    <!-- Soup -->
+                    <article class="bg-cream rounded-xl p-7 hover:shadow-lg transition">
+
+                        <div class="text-4xl mb-4" aria-hidden="true">🥣</div>
+
+                        <h3 class="text-xl font-bold text-green mb-3">
+                            Soup
+                        </h3>
+
+                        <p class="text-gray-600 text-sm leading-6 mb-4">
+                            The soup is cooked slowly to build a
+                            deep flavor.
+                        </p>
+
+                        <ul class="text-sm text-dark space-y-1 list-disc list-inside">
+                            <li>Black soup: dark and rich</li>
+                            <li>Clear soup: light and simple</li>
+                        </ul>
+
+                    </article>
+
+                    <!-- Meat -->
+                    <article class="bg-cream rounded-xl p-7 hover:shadow-lg transition">
+
+                        <div class="text-4xl mb-4" aria-hidden="true">🥩</div>
+
+                        <h3 class="text-xl font-bold text-green mb-3">
+                            Meat
+                        </h3>
+
+                        <p class="text-gray-600 text-sm leading-6 mb-4">
+                            Stewed meat is cooked in the soup until
+                            it becomes soft and tender.
+                        </p>
+
+                        <!-- TODO: list the exact meats the shop uses -->
+                        <ul class="text-sm text-dark space-y-1 list-disc list-inside">
+                            <li>Stewed meat</li>
+                            <li>Meatballs</li>
+                        </ul>
+
+                    </article>
+
+                    <!-- Herbs and Spices -->
+                    <article class="bg-cream rounded-xl p-7 hover:shadow-lg transition">
+
+                        <div class="text-4xl mb-4" aria-hidden="true">🌿</div>
+
+                        <h3 class="text-xl font-bold text-green mb-3">
+                            Herbs and Spices
+                        </h3>
+
+                        <p class="text-gray-600 text-sm leading-6 mb-4">
+                            Spices are simmered in the soup to give
+                            it a warm smell and taste.
+                        </p>
+
+                        <ul class="text-sm text-dark space-y-1 list-disc list-inside">
+                            <li>Star anise</li>
+                            <li>Cinnamon</li>
+                            <li>Garlic</li>
+                        </ul>
+
+                    </article>
+
+                    <!-- Vegetables -->
+                    <article class="bg-cream rounded-xl p-7 hover:shadow-lg transition">
+
+                        <div class="text-4xl mb-4" aria-hidden="true">🥬</div>
+
+                        <h3 class="text-xl font-bold text-green mb-3">
+                            Vegetables
+                        </h3>
+
+                        <p class="text-gray-600 text-sm leading-6 mb-4">
+                            Fresh vegetables add color and a
+                            crunchy texture.
+                        </p>
+
+                        <ul class="text-sm text-dark space-y-1 list-disc list-inside">
+                            <li>Bean sprouts</li>
+                            <li>Morning glory</li>
+                            <li>Spring onion and coriander</li>
+                        </ul>
+
+                    </article>
+
+                    <!-- Table Seasonings -->
+                    <article class="bg-cream rounded-xl p-7 hover:shadow-lg transition">
+
+                        <div class="text-4xl mb-4" aria-hidden="true">🌶️</div>
+
+                        <h3 class="text-xl font-bold text-green mb-3">
+                            Table Seasonings
+                        </h3>
+
+                        <p class="text-gray-600 text-sm leading-6 mb-4">
+                            Customers add these at the table to
+                            make the bowl their own.
+                        </p>
+
+                        <ul class="text-sm text-dark space-y-1 list-disc list-inside">
+                            <li>Chili flakes</li>
+                            <li>Sugar</li>
+                            <li>Fish sauce</li>
+                            <li>Chili vinegar</li>
+                        </ul>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CALL TO ACTION -->
+        <section class="bg-green py-16 px-4">
+
+            <div class="max-w-4xl mx-auto text-center">
+
+                <p class="text-beige uppercase tracking-widest text-sm mb-4">
+                    From Ingredients to Bowl
+                </p>
+
+                <h2 class="text-3xl md:text-4xl font-bold text-cream mb-5">
+                    Learn How We Cook
+                </h2>
+
+                <p class="text-cream/80 leading-7 max-w-2xl mx-auto mb-8">
+                    Discover the cooking methods and knowledge
+                    that turn these ingredients into a bowl of noodles.
+                </p>
+
+                <a href="knowledge.html"
+                    class="inline-block bg-beige text-green font-semibold px-8 py-3 rounded-full hover:bg-cream transition">
+
+                    Discover Our Knowledge →
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="bg-[#1C2B21] text-cream py-10 px-4">
+
+        <div class="max-w-6xl mx-auto">
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+
+                <!-- Shop Information -->
+                <div>
+                    <h2 class="text-xl font-bold mb-3">
+                        Mae Meow Thai Noodle Shop
+                    </h2>
+
+                    <p class="text-beige text-sm leading-6">
+                        Preserving Local Food Knowledge
+                        and Traditional Flavors.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="font-bold mb-3">
+                        Quick Links
+                    </h3>
+
+                    <div class="flex flex-col gap-2 text-sm text-beige">
+
+                        <a href="about.html" class="hover:text-white">About Us</a>
+                        <a href="menu.html" class="hover:text-white">Our Menu</a>
+                        <a href="ingredients.html" class="hover:text-white">Ingredients</a>
+                        <a href="knowledge.html" class="hover:text-white">Our Knowledge</a>
+
+                    </div>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h3 class="font-bold mb-3">
+                        Visit Our Shop
+                    </h3>
+
+                    <p class="text-beige text-sm leading-6">
+                        338/25 Muak Lek,<br>
+                        Muak Lek District,<br>
+                        Saraburi 18180, Thailand
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="border-t border-beige/30 mt-8 pt-6 text-center">
+
+                <p class="text-beige text-xs">
+                    © 2026 Mae Meow Thai Noodle Shop.
+                    All rights reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="src/script.js"></script>
+
+</body>
+
+</html>
