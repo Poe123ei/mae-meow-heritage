@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | Mae Meow Thai Noodle Shop</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom Tailwind Colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        green: "#263A2D",
+                        cream: "#F5EFE3",
+                        wood: "#A87545",
+                        beige: "#D6B98C",
+                        dark: "#35372F"
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-white text-dark">
+
+    <!-- HEADER -->
+    <header class="w-full">
+
+        <!-- Shop Name -->
+        <div class="bg-green text-center py-8 px-4">
+
+            <h1 class="text-3xl md:text-4xl font-bold text-cream">
+                Mae Meow Thai Noodle Shop
+            </h1>
+
+            <p class="text-beige mt-2 text-sm md:text-base">
+                Traditional Thai Noodles • Local Food Knowledge
+            </p>
+
+        </div>
+
+        <!-- NAVIGATION BAR -->
+        <nav class="bg-wood text-white">
+
+            <div class="max-w-7xl mx-auto px-4">
+
+                <div class="flex justify-between items-center py-4">
+
+                    <!-- Mobile Menu Button -->
+                    <button
+                        id="menuBtn"
+                        class="md:hidden text-2xl"
+                        aria-expanded="false"
+                        aria-controls="mobileMenu"
+                        aria-label="Toggle navigation menu">
+
+                        ☰
+
+                    </button>
+
+                    <!-- Desktop Navigation -->
+                    <div class="hidden md:flex justify-center items-center gap-6 lg:gap-8 w-full">
+
+                        <a href="index.html" class="hover:text-cream transition">
+                            Home
+                        </a>
+
+                        <a href="about.html" class="hover:text-cream transition">
+                            About Us
+                        </a>
+
+                        <a href="menu.html" class="hover:text-cream transition">
+                            Our Menu
+                        </a>
+
+                        <a href="ingredients.html" class="hover:text-cream transition">
+                            Ingredients
+                        </a>
+
+                        <a href="knowledge.html" class="hover:text-cream transition">
+                            Our Knowledge
+                        </a>
+
+                        <a href="contact.html" class="text-cream font-semibold underline underline-offset-8" aria-current="page">
+                            Contact
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- Mobile Navigation -->
+                <div id="mobileMenu" class="hidden md:hidden pb-5">
+
+                    <div class="flex flex-col gap-4">
+
+                        <a href="index.html" class="hover:text-beige transition">
+                            Home
+                        </a>
+
+                        <a href="about.html" class="hover:text-beige transition">
+                            About Us
+                        </a>
+
+                        <a href="menu.html" class="hover:text-beige transition">
+                            Our Menu
+                        </a>
+
+                        <a href="ingredients.html" class="hover:text-beige transition">
+                            Ingredients
+                        </a>
+
+                        <a href="knowledge.html" class="hover:text-beige transition">
+                            Our Knowledge
+                        </a>
+
+                        <a href="contact.html" class="text-cream font-semibold" aria-current="page">
+                            Contact
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="bg-cream">
+
+        <!-- PAGE HEADING -->
+        <section class="px-4 md:px-8 pt-16 pb-10">
+
+            <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-[1.2fr_1fr] gap-8 items-end">
+
+                <div>
+
+                    <p class="text-wood uppercase tracking-[0.3em] text-sm font-semibold mb-4">
+                        Contact Us
+                    </p>
+
+                    <h2 class="text-4xl md:text-6xl font-bold text-green leading-tight">
+                        Visit Us in<br>
+                        <span class="text-wood">Muak Lek.</span>
+                    </h2>
+
+                </div>
+
+                <p class="text-dark leading-8 md:border-l-2 md:border-beige md:pl-8">
+                    A bowl of traditional Thai noodles is waiting for you.
+                    Here is everything you need to find our shop.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT CARD: INFO PANEL + MAP -->
+        <section class="px-4 md:px-8 pb-16">
+
+            <div class="max-w-6xl mx-auto bg-white rounded-3xl shadow-xl overflow-hidden grid grid-cols-1 lg:grid-cols-[2fr_3fr]">
+
+                <!-- Info Panel -->
+                <div class="bg-green text-cream p-8 md:p-10 flex flex-col">
+
+                    <h3 class="text-2xl font-bold mb-1">
+                        Mae Meow Thai Noodle Shop
+                    </h3>
+
+                    <p class="text-beige mb-8" lang="th">
+                        แมวเหมียว เตี๋ยวต้มตุ๋น
+                    </p>
+
+                    <ul class="space-y-6 flex-1">
+
+                        <!-- Address -->
+                        <li class="flex gap-4">
+
+                            <span class="shrink-0 w-11 h-11 rounded-full bg-wood flex items-center justify-center text-lg" aria-hidden="true">📍</span>
+
+                            <div>
+                                <p class="text-beige uppercase tracking-widest text-xs font-semibold mb-1">
+                                    Address
+                                </p>
+
+                                <address class="not-italic leading-7">
+                                    338/25 Muak Lek, Muak Lek District,<br>
+                                    Saraburi 18180, Thailand
+                                </address>
+                            </div>
+
+                        </li>
+
+                        <!-- Opening Hours -->
+                        <li class="flex gap-4">
+
+                            <span class="shrink-0 w-11 h-11 rounded-full bg-wood flex items-center justify-center text-lg" aria-hidden="true">🕒</span>
+
+                            <div>
+                                <p class="text-beige uppercase tracking-widest text-xs font-semibold mb-1">
+                                    Opening Hours
+                                </p>
+
+                                <!-- TODO: add the real opening hours from the shop owner -->
+                                <p class="leading-7">
+                                    Days: —<br>
+                                    Time: —
+                                </p>
+                            </div>
+
+                        </li>
+
+                        <!-- Phone -->
+                        <li class="flex gap-4">
+
+                            <span class="shrink-0 w-11 h-11 rounded-full bg-wood flex items-center justify-center text-lg" aria-hidden="true">📞</span>
+
+                            <div>
+                                <p class="text-beige uppercase tracking-widest text-xs font-semibold mb-1">
+                                    Phone
+                                </p>
+
+                                <!-- TODO: add the phone number only if the owner agrees to publish it -->
+                                <p class="leading-7">
+                                    —
+                                </p>
+                            </div>
+
+                        </li>
+
+                    </ul>
+
+                    <a href="https://www.google.com/maps/search/?api=1&query=338%2F25+Muak+Lek%2C+Muak+Lek+District%2C+Saraburi+18180%2C+Thailand"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="mt-10 inline-flex justify-center bg-beige text-green font-semibold px-7 py-3 rounded-full hover:bg-cream transition">
+
+                        Get Directions →
+
+                    </a>
+
+                </div>
+
+                <!-- Map -->
+                <!-- TODO: check the map pin points to the correct shop location -->
+                <div class="min-h-[320px] lg:min-h-full">
+
+                    <iframe
+                        src="https://www.google.com/maps?q=338%2F25+Muak+Lek%2C+Muak+Lek+District%2C+Saraburi+18180%2C+Thailand&output=embed"
+                        title="Map showing the location of Mae Meow Thai Noodle Shop"
+                        class="w-full h-full min-h-[320px] border-0"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BEFORE YOU VISIT -->
+        <section class="bg-white py-16 px-4 md:px-8">
+
+            <div class="max-w-6xl mx-auto">
+
+                <h2 class="text-2xl md:text-3xl font-bold text-green mb-10 text-center">
+                    Before You Visit
+                </h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-0 md:divide-x divide-beige">
+
+                    <div class="px-6 py-6 text-center">
+
+                        <p class="text-5xl font-bold text-beige mb-3">01</p>
+
+                        <h3 class="text-lg font-bold text-green mb-2">
+                            Check the Menu
+                        </h3>
+
+                        <p class="text-gray-600 text-sm leading-6 mb-3">
+                            Choose your soup and noodles before you arrive.
+                        </p>
+
+                        <a href="menu.html" class="text-wood font-semibold text-sm hover:text-green transition">
+                            Our Menu →
+                        </a>
+
+                    </div>
+
+                    <div class="px-6 py-6 text-center">
+
+                        <p class="text-5xl font-bold text-beige mb-3">02</p>
+
+                        <h3 class="text-lg font-bold text-green mb-2">
+                            Learn the Ingredients
+                        </h3>
+
+                        <p class="text-gray-600 text-sm leading-6 mb-3">
+                            See what goes into every bowl.
+                        </p>
+
+                        <a href="ingredients.html" class="text-wood font-semibold text-sm hover:text-green transition">
+                            Ingredients →
+                        </a>
+
+                    </div>
+
+                    <div class="px-6 py-6 text-center">
+
+                        <p class="text-5xl font-bold text-beige mb-3">03</p>
+
+                        <h3 class="text-lg font-bold text-green mb-2">
+                            Hear Our Story
+                        </h3>
+
+                        <p class="text-gray-600 text-sm leading-6 mb-3">
+                            Discover the knowledge behind our food.
+                        </p>
+
+                        <a href="knowledge.html" class="text-wood font-semibold text-sm hover:text-green transition">
+                            Our Knowledge →
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="bg-[#1C2B21] text-cream py-10 px-4">
+
+        <div class="max-w-6xl mx-auto">
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+
+                <!-- Shop Information -->
+                <div>
+                    <h2 class="text-xl font-bold mb-3">
+                        Mae Meow Thai Noodle Shop
+                    </h2>
+
+                    <p class="text-beige text-sm leading-6">
+                        Preserving Local Food Knowledge
+                        and Traditional Flavors.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="font-bold mb-3">
+                        Quick Links
+                    </h3>
+
+                    <div class="flex flex-col gap-2 text-sm text-beige">
+
+                        <a href="about.html" class="hover:text-white">About Us</a>
+                        <a href="menu.html" class="hover:text-white">Our Menu</a>
+                        <a href="ingredients.html" class="hover:text-white">Ingredients</a>
+                        <a href="knowledge.html" class="hover:text-white">Our Knowledge</a>
+
+                    </div>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h3 class="font-bold mb-3">
+                        Visit Our Shop
+                    </h3>
+
+                    <p class="text-beige text-sm leading-6">
+                        338/25 Muak Lek,<br>
+                        Muak Lek District,<br>
+                        Saraburi 18180, Thailand
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="border-t border-beige/30 mt-8 pt-6 text-center">
+
+                <p class="text-beige text-xs">
+                    © 2026 Mae Meow Thai Noodle Shop.
+                    All rights reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="src/script.js"></script>
+
+</body>
+
+</html>

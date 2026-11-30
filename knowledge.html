@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Knowledge | Mae Meow Thai Noodle Shop</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom Tailwind Colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        green: "#263A2D",
+                        cream: "#F5EFE3",
+                        wood: "#A87545",
+                        beige: "#D6B98C",
+                        dark: "#35372F"
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-white text-dark">
+
+    <!-- HEADER -->
+    <header class="w-full">
+
+        <!-- Shop Name -->
+        <div class="bg-green text-center py-8 px-4">
+
+            <h1 class="text-3xl md:text-4xl font-bold text-cream">
+                Mae Meow Thai Noodle Shop
+            </h1>
+
+            <p class="text-beige mt-2 text-sm md:text-base">
+                Traditional Thai Noodles • Local Food Knowledge
+            </p>
+
+        </div>
+
+        <!-- NAVIGATION BAR -->
+        <nav class="bg-wood text-white">
+
+            <div class="max-w-7xl mx-auto px-4">
+
+                <div class="flex justify-between items-center py-4">
+
+                    <!-- Mobile Menu Button -->
+                    <button
+                        id="menuBtn"
+                        class="md:hidden text-2xl"
+                        aria-expanded="false"
+                        aria-controls="mobileMenu"
+                        aria-label="Toggle navigation menu">
+
+                        ☰
+
+                    </button>
+
+                    <!-- Desktop Navigation -->
+                    <div class="hidden md:flex justify-center items-center gap-6 lg:gap-8 w-full">
+
+                        <a href="index.html" class="hover:text-cream transition">
+                            Home
+                        </a>
+
+                        <a href="about.html" class="hover:text-cream transition">
+                            About Us
+                        </a>
+
+                        <a href="menu.html" class="hover:text-cream transition">
+                            Our Menu
+                        </a>
+
+                        <a href="ingredients.html" class="hover:text-cream transition">
+                            Ingredients
+                        </a>
+
+                        <a href="knowledge.html" class="text-cream font-semibold underline underline-offset-8" aria-current="page">
+                            Our Knowledge
+                        </a>
+
+                        <a href="contact.html" class="hover:text-cream transition">
+                            Contact
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- Mobile Navigation -->
+                <div id="mobileMenu" class="hidden md:hidden pb-5">
+
+                    <div class="flex flex-col gap-4">
+
+                        <a href="index.html" class="hover:text-beige transition">
+                            Home
+                        </a>
+
+                        <a href="about.html" class="hover:text-beige transition">
+                            About Us
+                        </a>
+
+                        <a href="menu.html" class="hover:text-beige transition">
+                            Our Menu
+                        </a>
+
+                        <a href="ingredients.html" class="hover:text-beige transition">
+                            Ingredients
+                        </a>
+
+                        <a href="knowledge.html" class="text-cream font-semibold" aria-current="page">
+                            Our Knowledge
+                        </a>
+
+                        <a href="contact.html" class="hover:text-beige transition">
+                            Contact
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="relative h-[320px] md:h-[400px] w-full overflow-hidden">
+
+            <img
+                src="./aboutshop.jpg"
+                alt="Inside Mae Meow Thai Noodle Shop"
+                class="absolute inset-0 w-full h-full object-cover object-center">
+
+            <!-- Dark Overlay -->
+            <div class="absolute inset-0 bg-black/55"></div>
+
+            <!-- Hero Content -->
+            <div class="relative z-10 h-full flex items-center justify-center text-center px-6">
+
+                <div class="max-w-3xl">
+
+                    <p class="text-beige uppercase tracking-[0.25em] text-sm md:text-base mb-4">
+                        Our Place, Our Heritage
+                    </p>
+
+                    <h2 class="text-4xl md:text-6xl font-bold text-cream leading-tight">
+                        Our Knowledge
+                    </h2>
+
+                    <p class="text-white text-base md:text-lg mt-5">
+                        The cooking methods, experience and stories
+                        shared by the people of Mae Meow.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- KNOWLEDGE HOLDER -->
+        <section class="bg-cream py-16 px-4 md:px-8">
+
+            <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+
+                <div>
+                    <img
+                        src="./hero.jpg"
+                        alt="Mae Meow Thai Noodle Shop"
+                        class="w-full h-[280px] md:h-[380px] object-cover rounded-2xl shadow-lg">
+                </div>
+
+                <div>
+
+                    <p class="text-wood uppercase tracking-widest text-sm font-semibold mb-3">
+                        The Knowledge Holder
+                    </p>
+
+                    <h2 class="text-3xl md:text-4xl font-bold text-green mb-6">
+                        Learning from Khao Mao
+                    </h2>
+
+                    <!-- TODO: add the owner's story from Interview 1 (4 November 2026) -->
+                    <p class="text-dark leading-8 mb-5">
+                        The knowledge on this page comes from Khao Mao,
+                        the owner of Mae Meow Thai Noodle Shop, and her
+                        sister. They shared how they cook, what they
+                        have learned, and why the food matters to them.
+                    </p>
+
+                    <!-- Quote from the interview -->
+                    <!-- TODO: replace with a real quote the owner approved -->
+                    <blockquote class="border-l-4 border-wood pl-5 italic text-green leading-8">
+                        "Add an approved quote from the interview here."
+                    </blockquote>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- COOKING PROCESS -->
+        <!-- TODO: check each step with the shop owner -->
+        <section class="bg-white py-16 px-4 md:px-8">
+
+            <div class="max-w-6xl mx-auto">
+
+                <div class="text-center mb-12">
+
+                    <p class="text-wood uppercase tracking-widest text-sm font-semibold mb-3">
+                        Step by Step
+                    </p>
+
+                    <h2 class="text-3xl md:text-4xl font-bold text-green">
+                        How a Bowl Is Made
+                    </h2>
+
+                </div>
+
+                <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                    <li class="bg-cream rounded-xl p-7">
+
+                        <div class="w-12 h-12 mb-4 rounded-full bg-green text-cream flex items-center justify-center text-xl font-bold">
+                            1
+                        </div>
+
+                        <h3 class="text-lg font-bold text-green mb-2">
+                            Prepare the Soup
+                        </h3>
+
+                        <p class="text-gray-600 text-sm leading-6">
+                            The soup is started early and simmered
+                            for a long time with spices.
+                        </p>
+
+                    </li>
+
+                    <li class="bg-cream rounded-xl p-7">
+
+                        <div class="w-12 h-12 mb-4 rounded-full bg-green text-cream flex items-center justify-center text-xl font-bold">
+                            2
+                        </div>
+
+                        <h3 class="text-lg font-bold text-green mb-2">
+                            Stew the Meat
+                        </h3>
+
+                        <p class="text-gray-600 text-sm leading-6">
+                            The meat cooks slowly in the soup
+                            until it is soft.
+                        </p>
+
+                    </li>
+
+                    <li class="bg-cream rounded-xl p-7">
+
+                        <div class="w-12 h-12 mb-4 rounded-full bg-green text-cream flex items-center justify-center text-xl font-bold">
+                            3
+                        </div>
+
+                        <h3 class="text-lg font-bold text-green mb-2">
+                            Cook the Noodles
+                        </h3>
+
+                        <p class="text-gray-600 text-sm leading-6">
+                            Noodles and vegetables are blanched
+                            quickly in hot water.
+                        </p>
+
+                    </li>
+
+                    <li class="bg-cream rounded-xl p-7">
+
+                        <div class="w-12 h-12 mb-4 rounded-full bg-green text-cream flex items-center justify-center text-xl font-bold">
+                            4
+                        </div>
+
+                        <h3 class="text-lg font-bold text-green mb-2">
+                            Serve the Bowl
+                        </h3>
+
+                        <p class="text-gray-600 text-sm leading-6">
+                            Everything goes into the bowl, topped
+                            with herbs and hot soup.
+                        </p>
+
+                    </li>
+
+                </ol>
+
+            </div>
+
+        </section>
+
+
+        <!-- QUESTIONS AND ANSWERS -->
+        <section class="bg-cream py-16 px-4 md:px-8">
+
+            <div class="max-w-3xl mx-auto">
+
+                <div class="text-center mb-10">
+
+                    <p class="text-wood uppercase tracking-widest text-sm font-semibold mb-3">
+                        From Our Interviews
+                    </p>
+
+                    <h2 class="text-3xl md:text-4xl font-bold text-green">
+                        Questions and Answers
+                    </h2>
+
+                </div>
+
+                <!-- Click a question to open its answer -->
+                <!-- TODO: fill in answers from the interviews -->
+                <div class="space-y-4">
+
+                    <details class="group bg-white rounded-xl p-6 shadow-sm">
+
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-green text-lg list-none">
+                            How did the shop begin?
+                            <span class="text-wood transition group-open:rotate-45 text-2xl" aria-hidden="true">+</span>
+                        </summary>
+
+                        <p class="text-gray-600 leading-7 mt-4">
+                            Answer from the interview with the shop owner.
+                        </p>
+
+                    </details>
+
+                    <details class="group bg-white rounded-xl p-6 shadow-sm">
+
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-green text-lg list-none">
+                            Where did the owner learn to cook?
+                            <span class="text-wood transition group-open:rotate-45 text-2xl" aria-hidden="true">+</span>
+                        </summary>
+
+                        <p class="text-gray-600 leading-7 mt-4">
+                            Answer from the interview with the shop owner.
+                        </p>
+
+                    </details>
+
+                    <details class="group bg-white rounded-xl p-6 shadow-sm">
+
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-green text-lg list-none">
+                            What makes the black soup special?
+                            <span class="text-wood transition group-open:rotate-45 text-2xl" aria-hidden="true">+</span>
+                        </summary>
+
+                        <p class="text-gray-600 leading-7 mt-4">
+                            Answer from the interview with the shop owner.
+                        </p>
+
+                    </details>
+
+                    <details class="group bg-white rounded-xl p-6 shadow-sm">
+
+                        <summary class="flex justify-between items-center cursor-pointer font-bold text-green text-lg list-none">
+                            Why is it important to keep this knowledge?
+                            <span class="text-wood transition group-open:rotate-45 text-2xl" aria-hidden="true">+</span>
+                        </summary>
+
+                        <p class="text-gray-600 leading-7 mt-4">
+                            Answer from the interview with the owner's sister.
+                        </p>
+
+                    </details>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SOURCES NOTE -->
+        <section class="bg-white py-12 px-4">
+
+            <div class="max-w-3xl mx-auto text-center">
+
+                <h2 class="text-xl font-bold text-green mb-3">
+                    Where This Knowledge Comes From
+                </h2>
+
+                <p class="text-gray-600 text-sm leading-7">
+                    The information on this page comes from interviews with
+                    the shop owner and her sister on 4 November 2026, and
+                    was shared with their permission. It was reviewed by
+                    the knowledge holder before publication.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- CALL TO ACTION -->
+        <section class="bg-green py-16 px-4">
+
+            <div class="max-w-4xl mx-auto text-center">
+
+                <p class="text-beige uppercase tracking-widest text-sm mb-4">
+                    Come and Taste It
+                </p>
+
+                <h2 class="text-3xl md:text-4xl font-bold text-cream mb-5">
+                    Visit Mae Meow
+                </h2>
+
+                <p class="text-cream/80 leading-7 max-w-2xl mx-auto mb-8">
+                    Try the dishes and learn more about the knowledge
+                    behind them at our shop in Muak Lek.
+                </p>
+
+                <a href="menu.html"
+                    class="inline-block bg-beige text-green font-semibold px-8 py-3 rounded-full hover:bg-cream transition">
+
+                    View Our Menu →
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="bg-[#1C2B21] text-cream py-10 px-4">
+
+        <div class="max-w-6xl mx-auto">
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+
+                <!-- Shop Information -->
+                <div>
+                    <h2 class="text-xl font-bold mb-3">
+                        Mae Meow Thai Noodle Shop
+                    </h2>
+
+                    <p class="text-beige text-sm leading-6">
+                        Preserving Local Food Knowledge
+                        and Traditional Flavors.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="font-bold mb-3">
+                        Quick Links
+                    </h3>
+
+                    <div class="flex flex-col gap-2 text-sm text-beige">
+
+                        <a href="about.html" class="hover:text-white">About Us</a>
+                        <a href="menu.html" class="hover:text-white">Our Menu</a>
+                        <a href="ingredients.html" class="hover:text-white">Ingredients</a>
+                        <a href="knowledge.html" class="hover:text-white">Our Knowledge</a>
+
+                    </div>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h3 class="font-bold mb-3">
+                        Visit Our Shop
+                    </h3>
+
+                    <p class="text-beige text-sm leading-6">
+                        338/25 Muak Lek,<br>
+                        Muak Lek District,<br>
+                        Saraburi 18180, Thailand
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="border-t border-beige/30 mt-8 pt-6 text-center">
+
+                <p class="text-beige text-xs">
+                    © 2026 Mae Meow Thai Noodle Shop.
+                    All rights reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="src/script.js"></script>
+
+</body>
+
+</html>
