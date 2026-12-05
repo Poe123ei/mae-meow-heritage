@@ -176,40 +176,44 @@
 
 
         <!-- KNOWLEDGE HOLDER -->
-        <section class="bg-cream py-16 px-4 md:px-8">
+        <section class="bg-cream py-8 md:py-10 px-4 md:px-8">
 
-            <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+            <div class="max-w-4xl mx-auto">
 
-                <div>
-                    <img
-                        src="./hero.jpg"
-                        alt="Mae Meow Thai Noodle Shop"
-                        class="w-full h-[280px] md:h-[380px] object-cover rounded-2xl shadow-lg">
-                </div>
+                <!-- One card: photo on the left, story on the right -->
+                <div class="bg-white rounded-2xl overflow-hidden border border-beige/60 shadow-lg grid grid-cols-1 md:grid-cols-5">
 
-                <div>
+                    <div class="md:col-span-2 relative">
+                        <img
+                            src="./hero.jpg"
+                            alt="Mae Meow Thai Noodle Shop"
+                            class="w-full h-40 md:h-full object-cover">
 
-                    <p class="text-wood uppercase tracking-widest text-sm font-semibold mb-3">
-                        The Knowledge Holder
-                    </p>
+                        <!-- Name tag on the photo -->
+                        <div class="absolute bottom-3 left-3 bg-green/90 text-cream rounded-full px-3 py-1.5 text-xs font-semibold">
+                            Khao Mao &amp; her sister
+                        </div>
+                    </div>
 
-                    <h2 class="text-3xl md:text-4xl font-bold text-green mb-6">
-                        Learning from Khao Mao
-                    </h2>
+                    <div class="md:col-span-3 p-5 md:p-6 flex flex-col justify-center">
 
-                    <!-- TODO: add the owner's story from Interview 1 (4 November 2026) -->
-                    <p class="text-dark leading-8 mb-5">
-                        The knowledge on this page comes from Khao Mao,
-                        the owner of Mae Meow Thai Noodle Shop, and her
-                        sister. They shared how they cook, what they
-                        have learned, and why the food matters to them.
-                    </p>
+                        <p class="text-wood uppercase tracking-widest text-xs font-semibold mb-2">
+                            The Knowledge Holder
+                        </p>
 
-                    <!-- Quote from the interview -->
-                    <!-- TODO: replace with a real quote the owner approved -->
-                    <blockquote class="border-l-4 border-wood pl-5 italic text-green leading-8">
-                        "Add an approved quote from the interview here."
-                    </blockquote>
+                        <h2 class="text-2xl font-bold text-green mb-3">
+                            Learning from Khao Mao
+                        </h2>
+
+                        <!-- TODO: add the owner's story from Interview 1 (4 November 2026) -->
+                        <p class="text-dark text-sm leading-6">
+                            The knowledge on this page comes from Khao Mao,
+                            the owner of Mae Meow Thai Noodle Shop, and her
+                            sister. They shared how they cook, what they
+                            have learned, and why the food matters to them.
+                        </p>
+
+                    </div>
 
                 </div>
 
@@ -236,12 +240,18 @@
 
                 </div>
 
-                <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="relative">
 
-                    <li class="bg-cream rounded-xl p-7">
+                <!-- Line joining the steps (large screens only) -->
+                <div class="hidden lg:block absolute top-16 left-[12%] right-[12%] h-0.5 bg-beige" aria-hidden="true"></div>
 
-                        <div class="w-12 h-12 mb-4 rounded-full bg-green text-cream flex items-center justify-center text-xl font-bold">
-                            1
+                <ol class="relative grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                    <li class="relative bg-cream rounded-2xl p-6 text-center hover:shadow-xl hover:-translate-y-1 transition duration-300">
+
+                        <div class="w-20 h-20 mx-auto mb-4 rounded-full bg-green text-cream border-4 border-white shadow-md flex flex-col items-center justify-center">
+                            <span class="text-[10px] uppercase tracking-widest text-beige">Step</span>
+                            <span class="text-2xl font-bold leading-none">1</span>
                         </div>
 
                         <h3 class="text-lg font-bold text-green mb-2">
@@ -255,10 +265,11 @@
 
                     </li>
 
-                    <li class="bg-cream rounded-xl p-7">
+                    <li class="relative bg-cream rounded-2xl p-6 text-center hover:shadow-xl hover:-translate-y-1 transition duration-300">
 
-                        <div class="w-12 h-12 mb-4 rounded-full bg-green text-cream flex items-center justify-center text-xl font-bold">
-                            2
+                        <div class="w-20 h-20 mx-auto mb-4 rounded-full bg-green text-cream border-4 border-white shadow-md flex flex-col items-center justify-center">
+                            <span class="text-[10px] uppercase tracking-widest text-beige">Step</span>
+                            <span class="text-2xl font-bold leading-none">2</span>
                         </div>
 
                         <h3 class="text-lg font-bold text-green mb-2">
@@ -272,10 +283,11 @@
 
                     </li>
 
-                    <li class="bg-cream rounded-xl p-7">
+                    <li class="relative bg-cream rounded-2xl p-6 text-center hover:shadow-xl hover:-translate-y-1 transition duration-300">
 
-                        <div class="w-12 h-12 mb-4 rounded-full bg-green text-cream flex items-center justify-center text-xl font-bold">
-                            3
+                        <div class="w-20 h-20 mx-auto mb-4 rounded-full bg-green text-cream border-4 border-white shadow-md flex flex-col items-center justify-center">
+                            <span class="text-[10px] uppercase tracking-widest text-beige">Step</span>
+                            <span class="text-2xl font-bold leading-none">3</span>
                         </div>
 
                         <h3 class="text-lg font-bold text-green mb-2">
@@ -289,10 +301,11 @@
 
                     </li>
 
-                    <li class="bg-cream rounded-xl p-7">
+                    <li class="relative bg-cream rounded-2xl p-6 text-center hover:shadow-xl hover:-translate-y-1 transition duration-300">
 
-                        <div class="w-12 h-12 mb-4 rounded-full bg-green text-cream flex items-center justify-center text-xl font-bold">
-                            4
+                        <div class="w-20 h-20 mx-auto mb-4 rounded-full bg-green text-cream border-4 border-white shadow-md flex flex-col items-center justify-center">
+                            <span class="text-[10px] uppercase tracking-widest text-beige">Step</span>
+                            <span class="text-2xl font-bold leading-none">4</span>
                         </div>
 
                         <h3 class="text-lg font-bold text-green mb-2">
@@ -307,6 +320,8 @@
                     </li>
 
                 </ol>
+
+                </div>
 
             </div>
 
@@ -331,57 +346,69 @@
                 </div>
 
                 <!-- Click a question to open its answer -->
-                <!-- TODO: fill in answers from the interviews -->
                 <div class="space-y-4">
 
-                    <details class="group bg-white rounded-xl p-6 shadow-sm">
+                    <details class="group bg-white rounded-xl border border-beige/60 shadow-sm overflow-hidden open:shadow-lg transition">
 
-                        <summary class="flex justify-between items-center cursor-pointer font-bold text-green text-lg list-none">
-                            How did the shop begin?
-                            <span class="text-wood transition group-open:rotate-45 text-2xl" aria-hidden="true">+</span>
+                        <summary class="flex items-center gap-4 cursor-pointer p-5 md:p-6 list-none group-open:bg-green transition">
+                            <span class="w-10 h-10 shrink-0 rounded-full bg-cream text-green font-bold flex items-center justify-center" aria-hidden="true">01</span>
+                            <span class="flex-1 font-bold text-green text-lg group-open:text-cream">How did the shop begin?</span>
+                            <span class="text-wood text-2xl transition group-open:rotate-45 group-open:text-beige" aria-hidden="true">+</span>
                         </summary>
 
-                        <p class="text-gray-600 leading-7 mt-4">
-                            Answer from the interview with the shop owner.
+                        <p class="text-gray-600 leading-7 p-6 pl-6 md:pl-20">
+                            "I started this shop because I wanted to share
+                            traditional Thai noodles with other people. I also
+                            wanted to earn a living, so I turned my love of this
+                            food into a small business."
                         </p>
 
                     </details>
 
-                    <details class="group bg-white rounded-xl p-6 shadow-sm">
+                    <details class="group bg-white rounded-xl border border-beige/60 shadow-sm overflow-hidden open:shadow-lg transition">
 
-                        <summary class="flex justify-between items-center cursor-pointer font-bold text-green text-lg list-none">
-                            Where did the owner learn to cook?
-                            <span class="text-wood transition group-open:rotate-45 text-2xl" aria-hidden="true">+</span>
+                        <summary class="flex items-center gap-4 cursor-pointer p-5 md:p-6 list-none group-open:bg-green transition">
+                            <span class="w-10 h-10 shrink-0 rounded-full bg-cream text-green font-bold flex items-center justify-center" aria-hidden="true">02</span>
+                            <span class="flex-1 font-bold text-green text-lg group-open:text-cream">Where did the owner learn to cook?</span>
+                            <span class="text-wood text-2xl transition group-open:rotate-45 group-open:text-beige" aria-hidden="true">+</span>
                         </summary>
 
-                        <p class="text-gray-600 leading-7 mt-4">
-                            Answer from the interview with the shop owner.
+                        <p class="text-gray-600 leading-7 p-6 pl-6 md:pl-20">
+                            "My husband taught me how to cook. I learned the
+                            recipes and cooking methods from him."
                         </p>
 
                     </details>
 
-                    <details class="group bg-white rounded-xl p-6 shadow-sm">
+                    <details class="group bg-white rounded-xl border border-beige/60 shadow-sm overflow-hidden open:shadow-lg transition">
 
-                        <summary class="flex justify-between items-center cursor-pointer font-bold text-green text-lg list-none">
-                            What makes the black soup special?
-                            <span class="text-wood transition group-open:rotate-45 text-2xl" aria-hidden="true">+</span>
+                        <summary class="flex items-center gap-4 cursor-pointer p-5 md:p-6 list-none group-open:bg-green transition">
+                            <span class="w-10 h-10 shrink-0 rounded-full bg-cream text-green font-bold flex items-center justify-center" aria-hidden="true">03</span>
+                            <span class="flex-1 font-bold text-green text-lg group-open:text-cream">What makes the black soup special?</span>
+                            <span class="text-wood text-2xl transition group-open:rotate-45 group-open:text-beige" aria-hidden="true">+</span>
                         </summary>
 
-                        <p class="text-gray-600 leading-7 mt-4">
-                            Answer from the interview with the shop owner.
+                        <p class="text-gray-600 leading-7 p-6 pl-6 md:pl-20">
+                            The black soup gets its dark color and rich taste
+                            from dark soy sauce and warm spices. In boat noodles
+                            (kuay tiew ruea), a little blood is also added to
+                            give the soup more body.
                         </p>
 
                     </details>
 
-                    <details class="group bg-white rounded-xl p-6 shadow-sm">
+                    <details class="group bg-white rounded-xl border border-beige/60 shadow-sm overflow-hidden open:shadow-lg transition">
 
-                        <summary class="flex justify-between items-center cursor-pointer font-bold text-green text-lg list-none">
-                            Why is it important to keep this knowledge?
-                            <span class="text-wood transition group-open:rotate-45 text-2xl" aria-hidden="true">+</span>
+                        <summary class="flex items-center gap-4 cursor-pointer p-5 md:p-6 list-none group-open:bg-green transition">
+                            <span class="w-10 h-10 shrink-0 rounded-full bg-cream text-green font-bold flex items-center justify-center" aria-hidden="true">04</span>
+                            <span class="flex-1 font-bold text-green text-lg group-open:text-cream">Why is it important to keep this knowledge?</span>
+                            <span class="text-wood text-2xl transition group-open:rotate-45 group-open:text-beige" aria-hidden="true">+</span>
                         </summary>
 
-                        <p class="text-gray-600 leading-7 mt-4">
-                            Answer from the interview with the owner's sister.
+                        <p class="text-gray-600 leading-7 p-6 pl-6 md:pl-20">
+                            "It is important because we can pass it on to the
+                            next generation. This way, young people can continue
+                            to enjoy and understand traditional Thai food."
                         </p>
 
                     </details>
@@ -396,18 +423,24 @@
         <!-- SOURCES NOTE -->
         <section class="bg-white py-12 px-4">
 
-            <div class="max-w-3xl mx-auto text-center">
+            <div class="max-w-3xl mx-auto bg-cream border-l-4 border-green rounded-xl p-6 md:p-8 flex gap-5 items-start">
 
-                <h2 class="text-xl font-bold text-green mb-3">
-                    Where This Knowledge Comes From
-                </h2>
+                <div class="w-12 h-12 shrink-0 rounded-full bg-green text-cream flex items-center justify-center text-xl" aria-hidden="true">📝</div>
 
-                <p class="text-gray-600 text-sm leading-7">
-                    The information on this page comes from interviews with
-                    the shop owner and her sister on 4 November 2026, and
-                    was shared with their permission. It was reviewed by
-                    the knowledge holder before publication.
-                </p>
+                <div>
+
+                    <h2 class="text-xl font-bold text-green mb-2">
+                        Where This Knowledge Comes From
+                    </h2>
+
+                    <p class="text-gray-600 text-sm leading-7">
+                        The information on this page comes from interviews with
+                        the shop owner and her sister on 4 November 2026, and
+                        was shared with their permission. It was reviewed by
+                        the knowledge holder before publication.
+                    </p>
+
+                </div>
 
             </div>
 

@@ -143,8 +143,8 @@
         <section class="relative h-[320px] md:h-[400px] w-full overflow-hidden">
 
             <img
-                src="./black.jpg"
-                alt="A bowl of black soup noodles showing its ingredients"
+                src="./ingredient.jpg"
+                alt="A bowl of beef noodles topped with dried shrimp, crushed peanuts, chili, meatballs, beef and greens"
                 class="absolute inset-0 w-full h-full object-cover object-center">
 
             <!-- Dark Overlay -->
@@ -176,7 +176,7 @@
 
 
         <!-- INTRODUCTION -->
-        <section class="bg-cream py-16 px-4 md:px-8">
+        <section class="bg-cream py-10 md:py-12 px-4 md:px-8">
 
             <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
 
@@ -206,9 +206,9 @@
 
                 <div>
                     <img
-                        src="./clean.jpg"
-                        alt="A bowl of clear soup noodles"
-                        class="w-full h-[280px] md:h-[360px] object-cover rounded-2xl shadow-lg">
+                        src="./ingredient1.jpg"
+                        alt="A bowl of noodles with sliced pork, meatballs, lime, dried shrimp, crushed peanuts and chili paste, with small bowls of seasonings behind it"
+                        class="w-full max-w-[280px] md:max-w-xs mx-auto h-auto rounded-2xl shadow-lg">
                 </div>
 
             </div>
@@ -237,135 +237,208 @@
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
 
                     <!-- Noodles -->
-                    <article class="bg-cream rounded-xl p-7 hover:shadow-lg transition">
+                    <article class="bg-white rounded-2xl overflow-hidden border border-beige/60 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300">
 
-                        <div class="text-4xl mb-4" aria-hidden="true">🍜</div>
+                        <!-- Card header -->
+                        <div class="bg-green px-6 py-5 flex items-center gap-4">
 
-                        <h3 class="text-xl font-bold text-green mb-3">
-                            Noodles
-                        </h3>
+                            <div class="w-14 h-14 shrink-0 rounded-full bg-cream flex items-center justify-center text-3xl" aria-hidden="true">🍜</div>
 
-                        <p class="text-gray-600 text-sm leading-6 mb-4">
-                            The base of every bowl. Customers choose
-                            the noodle type they like.
-                        </p>
+                            <div>
+                                <p class="text-beige text-xs font-semibold tracking-[0.25em]">01</p>
+                                <h3 class="text-xl font-bold text-cream">
+                                    Noodles
+                                </h3>
+                            </div>
 
-                        <ul class="text-sm text-dark space-y-1 list-disc list-inside">
-                            <li>Thin rice noodles</li>
-                            <li>Wide rice noodles</li>
-                            <li>Glass noodles</li>
-                            <li>Egg noodles</li>
-                        </ul>
+                        </div>
+
+                        <!-- Card body -->
+                        <div class="p-6">
+
+                            <p class="text-gray-600 text-sm leading-6 mb-5">
+                                The base of every bowl. Customers choose
+                                the noodle type they like.
+                            </p>
+                            <ul class="flex flex-wrap gap-2" aria-label="Noodles">
+                                <li class="bg-cream text-green text-xs font-medium px-3 py-1.5 rounded-full border border-beige/70">Thin rice noodles</li>
+                                <li class="bg-cream text-green text-xs font-medium px-3 py-1.5 rounded-full border border-beige/70">Wide rice noodles</li>
+                                <li class="bg-cream text-green text-xs font-medium px-3 py-1.5 rounded-full border border-beige/70">Glass noodles</li>
+                                <li class="bg-cream text-green text-xs font-medium px-3 py-1.5 rounded-full border border-beige/70">Egg noodles</li>
+                            </ul>
+
+                        </div>
 
                     </article>
 
                     <!-- Soup -->
-                    <article class="bg-cream rounded-xl p-7 hover:shadow-lg transition">
+                    <article class="bg-white rounded-2xl overflow-hidden border border-beige/60 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300">
 
-                        <div class="text-4xl mb-4" aria-hidden="true">🥣</div>
+                        <!-- Card header -->
+                        <div class="bg-green px-6 py-5 flex items-center gap-4">
 
-                        <h3 class="text-xl font-bold text-green mb-3">
-                            Soup
-                        </h3>
+                            <div class="w-14 h-14 shrink-0 rounded-full bg-cream flex items-center justify-center text-3xl" aria-hidden="true">🥣</div>
 
-                        <p class="text-gray-600 text-sm leading-6 mb-4">
-                            The soup is cooked slowly to build a
-                            deep flavor.
-                        </p>
+                            <div>
+                                <p class="text-beige text-xs font-semibold tracking-[0.25em]">02</p>
+                                <h3 class="text-xl font-bold text-cream">
+                                    Soup
+                                </h3>
+                            </div>
 
-                        <ul class="text-sm text-dark space-y-1 list-disc list-inside">
-                            <li>Black soup: dark and rich</li>
-                            <li>Clear soup: light and simple</li>
-                        </ul>
+                        </div>
+
+                        <!-- Card body -->
+                        <div class="p-6">
+
+                            <p class="text-gray-600 text-sm leading-6 mb-5">
+                                The soup is cooked slowly to build a
+                                deep flavor.
+                            </p>
+                            <ul class="flex flex-wrap gap-2" aria-label="Soup">
+                                <li class="bg-cream text-green text-xs font-medium px-3 py-1.5 rounded-full border border-beige/70">Black soup: dark and rich</li>
+                                <li class="bg-cream text-green text-xs font-medium px-3 py-1.5 rounded-full border border-beige/70">Clear soup: light and simple</li>
+                            </ul>
+
+                        </div>
 
                     </article>
 
                     <!-- Meat -->
-                    <article class="bg-cream rounded-xl p-7 hover:shadow-lg transition">
+                    <article class="bg-white rounded-2xl overflow-hidden border border-beige/60 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300">
 
-                        <div class="text-4xl mb-4" aria-hidden="true">🥩</div>
+                        <!-- Card header -->
+                        <div class="bg-green px-6 py-5 flex items-center gap-4">
 
-                        <h3 class="text-xl font-bold text-green mb-3">
-                            Meat
-                        </h3>
+                            <div class="w-14 h-14 shrink-0 rounded-full bg-cream flex items-center justify-center text-3xl" aria-hidden="true">🥩</div>
 
-                        <p class="text-gray-600 text-sm leading-6 mb-4">
-                            Stewed meat is cooked in the soup until
-                            it becomes soft and tender.
-                        </p>
+                            <div>
+                                <p class="text-beige text-xs font-semibold tracking-[0.25em]">03</p>
+                                <h3 class="text-xl font-bold text-cream">
+                                    Meat
+                                </h3>
+                            </div>
 
-                        <!-- TODO: list the exact meats the shop uses -->
-                        <ul class="text-sm text-dark space-y-1 list-disc list-inside">
-                            <li>Stewed meat</li>
-                            <li>Meatballs</li>
-                        </ul>
+                        </div>
+
+                        <!-- Card body -->
+                        <div class="p-6">
+
+                            <p class="text-gray-600 text-sm leading-6 mb-5">
+                                Stewed meat is cooked in the soup until
+                                it becomes soft and tender.
+                            </p>
+
+                            <!-- TODO: list the exact meats the shop uses -->
+                            <ul class="flex flex-wrap gap-2" aria-label="Meat">
+                                <li class="bg-cream text-green text-xs font-medium px-3 py-1.5 rounded-full border border-beige/70">Stewed meat</li>
+                                <li class="bg-cream text-green text-xs font-medium px-3 py-1.5 rounded-full border border-beige/70">Meatballs</li>
+                            </ul>
+
+                        </div>
 
                     </article>
 
                     <!-- Herbs and Spices -->
-                    <article class="bg-cream rounded-xl p-7 hover:shadow-lg transition">
+                    <article class="bg-white rounded-2xl overflow-hidden border border-beige/60 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300">
 
-                        <div class="text-4xl mb-4" aria-hidden="true">🌿</div>
+                        <!-- Card header -->
+                        <div class="bg-green px-6 py-5 flex items-center gap-4">
 
-                        <h3 class="text-xl font-bold text-green mb-3">
-                            Herbs and Spices
-                        </h3>
+                            <div class="w-14 h-14 shrink-0 rounded-full bg-cream flex items-center justify-center text-3xl" aria-hidden="true">🌿</div>
 
-                        <p class="text-gray-600 text-sm leading-6 mb-4">
-                            Spices are simmered in the soup to give
-                            it a warm smell and taste.
-                        </p>
+                            <div>
+                                <p class="text-beige text-xs font-semibold tracking-[0.25em]">04</p>
+                                <h3 class="text-xl font-bold text-cream">
+                                    Herbs and Spices
+                                </h3>
+                            </div>
 
-                        <ul class="text-sm text-dark space-y-1 list-disc list-inside">
-                            <li>Star anise</li>
-                            <li>Cinnamon</li>
-                            <li>Garlic</li>
-                        </ul>
+                        </div>
+
+                        <!-- Card body -->
+                        <div class="p-6">
+
+                            <p class="text-gray-600 text-sm leading-6 mb-5">
+                                Spices are simmered in the soup to give
+                                it a warm smell and taste.
+                            </p>
+                            <ul class="flex flex-wrap gap-2" aria-label="Herbs and Spices">
+                                <li class="bg-cream text-green text-xs font-medium px-3 py-1.5 rounded-full border border-beige/70">Star anise</li>
+                                <li class="bg-cream text-green text-xs font-medium px-3 py-1.5 rounded-full border border-beige/70">Cinnamon</li>
+                                <li class="bg-cream text-green text-xs font-medium px-3 py-1.5 rounded-full border border-beige/70">Garlic</li>
+                            </ul>
+
+                        </div>
 
                     </article>
 
                     <!-- Vegetables -->
-                    <article class="bg-cream rounded-xl p-7 hover:shadow-lg transition">
+                    <article class="bg-white rounded-2xl overflow-hidden border border-beige/60 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300">
 
-                        <div class="text-4xl mb-4" aria-hidden="true">🥬</div>
+                        <!-- Card header -->
+                        <div class="bg-green px-6 py-5 flex items-center gap-4">
 
-                        <h3 class="text-xl font-bold text-green mb-3">
-                            Vegetables
-                        </h3>
+                            <div class="w-14 h-14 shrink-0 rounded-full bg-cream flex items-center justify-center text-3xl" aria-hidden="true">🥬</div>
 
-                        <p class="text-gray-600 text-sm leading-6 mb-4">
-                            Fresh vegetables add color and a
-                            crunchy texture.
-                        </p>
+                            <div>
+                                <p class="text-beige text-xs font-semibold tracking-[0.25em]">05</p>
+                                <h3 class="text-xl font-bold text-cream">
+                                    Vegetables
+                                </h3>
+                            </div>
 
-                        <ul class="text-sm text-dark space-y-1 list-disc list-inside">
-                            <li>Bean sprouts</li>
-                            <li>Morning glory</li>
-                            <li>Spring onion and coriander</li>
-                        </ul>
+                        </div>
+
+                        <!-- Card body -->
+                        <div class="p-6">
+
+                            <p class="text-gray-600 text-sm leading-6 mb-5">
+                                Fresh vegetables add color and a
+                                crunchy texture.
+                            </p>
+                            <ul class="flex flex-wrap gap-2" aria-label="Vegetables">
+                                <li class="bg-cream text-green text-xs font-medium px-3 py-1.5 rounded-full border border-beige/70">Bean sprouts</li>
+                                <li class="bg-cream text-green text-xs font-medium px-3 py-1.5 rounded-full border border-beige/70">Morning glory</li>
+                                <li class="bg-cream text-green text-xs font-medium px-3 py-1.5 rounded-full border border-beige/70">Spring onion and coriander</li>
+                            </ul>
+
+                        </div>
 
                     </article>
 
                     <!-- Table Seasonings -->
-                    <article class="bg-cream rounded-xl p-7 hover:shadow-lg transition">
+                    <article class="bg-white rounded-2xl overflow-hidden border border-beige/60 shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300">
 
-                        <div class="text-4xl mb-4" aria-hidden="true">🌶️</div>
+                        <!-- Card header -->
+                        <div class="bg-green px-6 py-5 flex items-center gap-4">
 
-                        <h3 class="text-xl font-bold text-green mb-3">
-                            Table Seasonings
-                        </h3>
+                            <div class="w-14 h-14 shrink-0 rounded-full bg-cream flex items-center justify-center text-3xl" aria-hidden="true">🌶️</div>
 
-                        <p class="text-gray-600 text-sm leading-6 mb-4">
-                            Customers add these at the table to
-                            make the bowl their own.
-                        </p>
+                            <div>
+                                <p class="text-beige text-xs font-semibold tracking-[0.25em]">06</p>
+                                <h3 class="text-xl font-bold text-cream">
+                                    Table Seasonings
+                                </h3>
+                            </div>
 
-                        <ul class="text-sm text-dark space-y-1 list-disc list-inside">
-                            <li>Chili flakes</li>
-                            <li>Sugar</li>
-                            <li>Fish sauce</li>
-                            <li>Chili vinegar</li>
-                        </ul>
+                        </div>
+
+                        <!-- Card body -->
+                        <div class="p-6">
+
+                            <p class="text-gray-600 text-sm leading-6 mb-5">
+                                Customers add these at the table to
+                                make the bowl their own.
+                            </p>
+                            <ul class="flex flex-wrap gap-2" aria-label="Table Seasonings">
+                                <li class="bg-cream text-green text-xs font-medium px-3 py-1.5 rounded-full border border-beige/70">Chili flakes</li>
+                                <li class="bg-cream text-green text-xs font-medium px-3 py-1.5 rounded-full border border-beige/70">Sugar</li>
+                                <li class="bg-cream text-green text-xs font-medium px-3 py-1.5 rounded-full border border-beige/70">Fish sauce</li>
+                                <li class="bg-cream text-green text-xs font-medium px-3 py-1.5 rounded-full border border-beige/70">Chili vinegar</li>
+                            </ul>
+
+                        </div>
 
                     </article>
 

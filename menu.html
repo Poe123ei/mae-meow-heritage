@@ -143,8 +143,8 @@
         <section class="relative h-[320px] md:h-[400px] w-full overflow-hidden">
 
             <img
-                src="./noodle.jpg"
-                alt="A bowl of Thai noodles from Mae Meow"
+                src="./menu.webp"
+                alt="The front of Mae Meow shop, with a handwritten chalkboard menu beside an arched wooden door"
                 class="absolute inset-0 w-full h-full object-cover object-center">
 
             <!-- Dark Overlay -->
@@ -306,8 +306,8 @@
                     <article class="menu-item bg-cream rounded-xl shadow-md overflow-hidden hover:shadow-lg transition" data-category="noodles">
 
                         <img
-                            src="./black.jpg"
-                            alt="Thai noodles with black soup"
+                            src="./beef1%20soup.webp"
+                            alt="Beef noodles with yellow egg noodles, meatballs and sliced beef in dark soup"
                             class="w-full h-60 object-cover">
 
                         <div class="p-6">
@@ -322,10 +322,15 @@
                                     Thai Noodles with Black Soup
                                 </h3>
 
-                                <!-- TODO: add the real price from the shop -->
-                                <span class="shrink-0 bg-green text-cream text-sm font-semibold px-3 py-1 rounded-full">
-                                    ฿ —
-                                </span>
+                                <!-- Price choices -->
+                                <div class="shrink-0 flex gap-2" aria-label="Price choices: 50 baht or 60 baht">
+                                    <span class="bg-green text-cream text-sm font-semibold px-3 py-1 rounded-full">
+                                        ฿50
+                                    </span>
+                                    <span class="bg-green text-cream text-sm font-semibold px-3 py-1 rounded-full">
+                                        ฿60
+                                    </span>
+                                </div>
 
                             </div>
 
@@ -342,8 +347,8 @@
                     <article class="menu-item bg-cream rounded-xl shadow-md overflow-hidden hover:shadow-lg transition" data-category="noodles">
 
                         <img
-                            src="./clean.jpg"
-                            alt="Thai noodles with clear soup"
+                            src="./beef%20soup.webp"
+                            alt="Beef noodles with thin rice noodles, meatballs, sliced beef and bean sprouts in a lighter soup"
                             class="w-full h-60 object-cover">
 
                         <div class="p-6">
@@ -358,10 +363,15 @@
                                     Thai Noodles with Clear Soup
                                 </h3>
 
-                                <!-- TODO: add the real price from the shop -->
-                                <span class="shrink-0 bg-green text-cream text-sm font-semibold px-3 py-1 rounded-full">
-                                    ฿ —
-                                </span>
+                                <!-- Price choices -->
+                                <div class="shrink-0 flex gap-2" aria-label="Price choices: 50 baht or 60 baht">
+                                    <span class="bg-green text-cream text-sm font-semibold px-3 py-1 rounded-full">
+                                        ฿50
+                                    </span>
+                                    <span class="bg-green text-cream text-sm font-semibold px-3 py-1 rounded-full">
+                                        ฿60
+                                    </span>
+                                </div>
 
                             </div>
 
@@ -375,7 +385,48 @@
 
                     </article>
 
-                    <!-- Item 3 -->
+                    <!-- Item 3: only shown when the "Noodles" filter is clicked, not in "All" -->
+                    <article class="menu-item bg-cream rounded-xl shadow-md overflow-hidden hover:shadow-lg transition" data-category="noodles" data-hide-in-all hidden>
+
+                        <img
+                            src="./beef2%20soup.webp"
+                            alt="Beef noodles with sliced beef, meatballs, glass noodles and green vegetables in dark soup"
+                            class="w-full h-60 object-cover">
+
+                        <div class="p-6">
+
+                            <p class="text-wood uppercase tracking-widest text-xs font-semibold mb-2">
+                                Noodles
+                            </p>
+
+                            <div class="flex justify-between items-start gap-4 mb-3">
+
+                                <h3 class="text-xl font-bold text-green">
+                                    Beef Noodle Soup
+                                </h3>
+
+                                <!-- Price choices -->
+                                <div class="shrink-0 flex gap-2" aria-label="Price choices: 50 baht or 60 baht">
+                                    <span class="bg-green text-cream text-sm font-semibold px-3 py-1 rounded-full">
+                                        ฿50
+                                    </span>
+                                    <span class="bg-green text-cream text-sm font-semibold px-3 py-1 rounded-full">
+                                        ฿60
+                                    </span>
+                                </div>
+
+                            </div>
+
+                            <p class="text-gray-600 text-sm leading-6">
+                                Sliced beef and beef balls with fresh
+                                greens, served in a rich soup.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                    <!-- Item 4 -->
                     <article class="menu-item bg-cream rounded-xl shadow-md overflow-hidden hover:shadow-lg transition" data-category="dessert">
 
                         <img
@@ -395,9 +446,8 @@
                                     Khanom Thuai
                                 </h3>
 
-                                <!-- TODO: add the real price from the shop -->
-                                <span class="shrink-0 bg-green text-cream text-sm font-semibold px-3 py-1 rounded-full">
-                                    ฿ —
+                                <span class="shrink-0 bg-wood text-white text-sm font-semibold px-3 py-1 rounded-full uppercase tracking-wide">
+                                    Free
                                 </span>
 
                             </div>
@@ -410,6 +460,208 @@
                         </div>
 
                     </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FULL MENU LIST (typed from the shop's chalkboard) -->
+        <section class="bg-cream py-16 px-4 md:px-8">
+
+            <div class="max-w-6xl mx-auto">
+
+                <div class="text-center mb-10">
+
+                    <p class="text-wood uppercase tracking-widest text-sm font-semibold mb-3">
+                        Prices
+                    </p>
+
+                    <h2 class="text-3xl md:text-4xl font-bold text-green">
+                        Full Menu
+                    </h2>
+
+                    <p class="text-gray-600 mt-3">
+                        Every bowl comes in regular or special size.
+                    </p>
+
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+                <!-- Noodle Soup -->
+                <div class="bg-white rounded-xl shadow-sm p-6 md:p-8">
+
+                    <h3 class="text-2xl font-bold text-green">
+                        Noodle Soup <span class="text-wood text-lg font-semibold" lang="th">ก๋วยเตี๋ยว</span>
+                    </h3>
+
+                    <p class="text-gray-600 text-sm mt-1 mb-4">
+                        Served with noodles.
+                    </p>
+
+                    <table class="w-full text-dark">
+                        <thead>
+                            <tr class="text-xs uppercase tracking-widest text-wood">
+                                <th scope="col" class="text-left font-semibold pb-2">Dish</th>
+                                <th scope="col" class="font-semibold pb-2 w-20">Regular</th>
+                                <th scope="col" class="font-semibold pb-2 w-20">Special</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-t border-beige/50">
+                                <td class="py-3 pr-2">
+                                    <span class="font-semibold text-green">Stewed Beef</span>
+                                    <span class="block text-xs text-gray-500" lang="th">เนื้อตุ๋น</span>
+                                </td>
+                                <td class="py-3 text-center">฿60</td>
+                                <td class="py-3 text-center">฿70</td>
+                            </tr>
+                            <tr class="border-t border-beige/50">
+                                <td class="py-3 pr-2">
+                                    <span class="font-semibold text-green">Sliced Beef</span>
+                                    <span class="block text-xs text-gray-500" lang="th">เนื้อสไลด์</span>
+                                </td>
+                                <td class="py-3 text-center">฿70</td>
+                                <td class="py-3 text-center">฿80</td>
+                            </tr>
+                            <tr class="border-t border-beige/50">
+                                <td class="py-3 pr-2">
+                                    <span class="font-semibold text-green">Mixed Beef</span>
+                                    <span class="block text-xs text-gray-500" lang="th">เนื้อรวม</span>
+                                </td>
+                                <td class="py-3 text-center">฿80</td>
+                                <td class="py-3 text-center">฿90</td>
+                            </tr>
+                            <tr class="border-t border-beige/50">
+                                <td class="py-3 pr-2">
+                                    <span class="font-semibold text-green">Stewed Pork</span>
+                                    <span class="block text-xs text-gray-500" lang="th">หมูตุ๋น</span>
+                                </td>
+                                <td class="py-3 text-center">฿50</td>
+                                <td class="py-3 text-center">฿60</td>
+                            </tr>
+                            <tr class="border-t border-beige/50">
+                                <td class="py-3 pr-2">
+                                    <span class="font-semibold text-green">Sliced Pork</span>
+                                    <span class="block text-xs text-gray-500" lang="th">หมูสไลด์</span>
+                                </td>
+                                <td class="py-3 text-center">฿60</td>
+                                <td class="py-3 text-center">฿70</td>
+                            </tr>
+                            <tr class="border-t border-beige/50">
+                                <td class="py-3 pr-2">
+                                    <span class="font-semibold text-green">Mixed Pork</span>
+                                    <span class="block text-xs text-gray-500" lang="th">หมูรวม</span>
+                                </td>
+                                <td class="py-3 text-center">฿70</td>
+                                <td class="py-3 text-center">฿80</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                </div>
+
+                <!-- Kao Lao -->
+                <div class="bg-white rounded-xl shadow-sm p-6 md:p-8">
+
+                    <h3 class="text-2xl font-bold text-green">
+                        Kao Lao <span class="text-wood text-lg font-semibold" lang="th">เกาเหลา</span>
+                    </h3>
+
+                    <p class="text-gray-600 text-sm mt-1 mb-4">
+                        The same soup, served without noodles.
+                    </p>
+
+                    <table class="w-full text-dark">
+                        <thead>
+                            <tr class="text-xs uppercase tracking-widest text-wood">
+                                <th scope="col" class="text-left font-semibold pb-2">Dish</th>
+                                <th scope="col" class="font-semibold pb-2 w-20">Regular</th>
+                                <th scope="col" class="font-semibold pb-2 w-20">Special</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-t border-beige/50">
+                                <td class="py-3 pr-2">
+                                    <span class="font-semibold text-green">Beef</span>
+                                    <span class="block text-xs text-gray-500" lang="th">เนื้อ</span>
+                                </td>
+                                <td class="py-3 text-center">฿70</td>
+                                <td class="py-3 text-center">฿80</td>
+                            </tr>
+                            <tr class="border-t border-beige/50">
+                                <td class="py-3 pr-2">
+                                    <span class="font-semibold text-green">Mixed Beef</span>
+                                    <span class="block text-xs text-gray-500" lang="th">เนื้อรวม</span>
+                                </td>
+                                <td class="py-3 text-center">฿80</td>
+                                <td class="py-3 text-center">฿90</td>
+                            </tr>
+                            <tr class="border-t border-beige/50">
+                                <td class="py-3 pr-2">
+                                    <span class="font-semibold text-green">Pork</span>
+                                    <span class="block text-xs text-gray-500" lang="th">หมู</span>
+                                </td>
+                                <td class="py-3 text-center">฿60</td>
+                                <td class="py-3 text-center">฿70</td>
+                            </tr>
+                            <tr class="border-t border-beige/50">
+                                <td class="py-3 pr-2">
+                                    <span class="font-semibold text-green">Mixed Pork</span>
+                                    <span class="block text-xs text-gray-500" lang="th">หมูรวม</span>
+                                </td>
+                                <td class="py-3 text-center">฿70</td>
+                                <td class="py-3 text-center">฿80</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                </div>
+
+                </div>
+
+                <!-- Extras -->
+                <div class="bg-white rounded-xl shadow-sm p-6 md:p-8 mt-8">
+
+                    <h3 class="text-2xl font-bold text-green mb-4">
+                        Extras
+                    </h3>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-10">
+
+                    <div class="flex justify-between items-baseline gap-3 border-t border-beige/50 py-3">
+                        <span>
+                            <span class="font-semibold text-green">Steamed Rice</span>
+                            <span class="text-xs text-gray-500 ml-1" lang="th">ข้าวเปล่า</span>
+                        </span>
+                        <span>฿10</span>
+                    </div>
+                    <div class="flex justify-between items-baseline gap-3 border-t border-beige/50 py-3">
+                        <span>
+                            <span class="font-semibold text-green">Crispy Wonton</span>
+                            <span class="text-xs text-gray-500 ml-1" lang="th">เกี๊ยวกรอบ</span>
+                        </span>
+                        <span>฿15</span>
+                    </div>
+                    <div class="flex justify-between items-baseline gap-3 border-t border-beige/50 py-3">
+                        <span>
+                            <span class="font-semibold text-green">Pork Crackling</span>
+                            <span class="text-xs text-gray-500 ml-1" lang="th">แคบหมู</span>
+                        </span>
+                        <span>฿20</span>
+                    </div>
+                    <div class="flex justify-between items-baseline gap-3 border-t border-beige/50 py-3">
+                        <span>
+                            <span class="font-semibold text-green">Drinks</span>
+                            <span class="text-xs text-gray-500 ml-1" lang="th">เครื่องดื่ม</span>
+                        </span>
+                        <span>฿15</span>
+                    </div>
+
+                    </div>
 
                 </div>
 
