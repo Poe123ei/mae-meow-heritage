@@ -32,7 +32,12 @@ filterButtons.forEach((button) => {
 
         // Show only the items in the chosen category
         menuItems.forEach((item) => {
-            item.hidden = filter !== "all" && item.dataset.category !== filter;
+            if (filter === "all") {
+                // Some items (marked data-hide-in-all) only appear in their own category
+                item.hidden = item.hasAttribute("data-hide-in-all");
+            } else {
+                item.hidden = item.dataset.category !== filter;
+            }
         });
 
         // Highlight the active button
