@@ -20,17 +20,24 @@
   - Wood brown text on cream (about 3.5 : 1)
   - White text on the wood brown menu bar (about 4 : 1)
   - The WCAG target for normal text is 4.5 : 1. A darker brown would fix this.
-- I have not tested with a real screen reader. [Delete this if I tested it.]
+- I have not tested the website with a real screen reader.
 - The site needs internet to load Tailwind from the CDN.
 
 ## Ethics
 
 - **Consent:**
-  - Information, names and photos are used only with the owner's permission (see `cultural-documentation.md`).
-  - Faces, voices or names are shared publicly only with a clear written yes.
+  - The owner gave verbal (spoken) permission on 4 Nov 2026 to use the interview information, her name and photos of the shop and food (see `cultural-documentation.md`).
+  - I asked her to confirm this in writing.
+- **Faces and voices:** the owner said no to showing faces or voices in public. The website, blog post and videos do not show anyone's face or voice.
 - **Credit:** the knowledge belongs to the owner and her family. The website names them as the knowledge holders. It does not present the knowledge as mine.
-- **Accuracy:** I tried to use the owner's own words. Information that is not a direct quote should be marked or checked with her.
+- **Accuracy:**
+  - I used the owner's own words where possible.
+  - The black soup answer is paraphrased from her explanation and marked as not a direct quote.
+  - The owner checked the website on 30 Nov 2026.
 - **No personal data collected:** the website has no forms, accounts or tracking.
-- **No recipes shared:** the website explains the cooking steps in general but does not publish exact recipes, so the shop's business is protected. [Keep only if true.]
+- **No recipes shared:** the website explains the cooking steps in general but does not publish exact recipes, so the shop's business is protected.
 - **AI use:** recorded honestly in `ai-ledger.md`.
-- **Ownership after the course:** [What happens to the website after the course? For example: "I will give the files to the owner" or "the owner can ask me to remove any content."]
+- **Ownership after the course:**
+  - The knowledge and photos belong to the shop.
+  - After the course, I will give the website files to the owner.
+  - She can ask me to change or remove any content at any time.
