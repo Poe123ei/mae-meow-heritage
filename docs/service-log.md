@@ -2,15 +2,10 @@
 
 **Requirement:** at least 6 hours of service with the community partner.
 
-> Write only real times. Service means time spent with or for the community partner, such as visiting, interviewing, photographing, reviewing content with the owner or giving the website to her.
-
-| Date | Start | End | Hours | Where | What I did | With whom |
-|---|---|---|---|---|---|---|
-| 4 Nov 2026 | [ ] | [ ] | [ ] | Mae Meow, Muak Lek | First contact; interviews | Owner and her sister |
-| 8 Nov 2026 | [ ] | [ ] | [ ] | Mae Meow | Photographs | [ ] |
-| [ ] | [ ] | [ ] | [ ] | [ ] | Community-systems map | [ ] |
-| [ ] | [ ] | [ ] | [ ] | [ ] | Content review with the owner | Owner |
-| [ ] | [ ] | [ ] | [ ] | [ ] | Showing the website / feedback form | Owner |
-| | | | **Total: [ ]** | | | |
-
-**Partner confirmation:** [owner's signature or message, if your course asks for it]
+| Date | Time | Hours | Where | What I did | With whom |
+|---|---|---|---|---|---|
+| 4 Nov 2026 | 11:00–13:00 | 2 | Mae Meow, Muak Lek | First contact; interviews; asked for permission | Owner and her sister |
+| 8 Nov 2026 | 14:00–15:00 | 1 | Mae Meow | Took photographs; chalkboard menu | Owner |
+| 25 Nov 2026 | 13:00–14:00 | 1 | Mae Meow | Community-systems map | Owner |
+| 30 Nov 2026 | 15:00–17:00 | 2 | Mae Meow | Owner reviewed the website; gave her the feedback form; asked for written permission | Owner |
+| | | **Total: 6 hours** | | | |
