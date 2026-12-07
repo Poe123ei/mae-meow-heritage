@@ -7,7 +7,7 @@ https://doi.org/10.65763/jmss.2026.e283039
 **Summary:**
 - Researchers worked with a Bangkok community, using interviews and focus groups, to plan a digital platform for its heritage, including traditional food.
 - They recommend voice narration, short videos, access for visually impaired users, mobile access, QR codes and several languages.
-- Community leaders and knowledge holders should provide the content, and local officers should keep it updated.
+- Community leaders and knowledge holders should give the content, and local officers should keep it updated.
 - They warn that many knowledge holders are elderly, so the knowledge is at risk.
 
 ## Source 2
@@ -18,21 +18,9 @@ https://www.mdpi.com/2071-1050/14/12/6978
 - Community-based research in Loei province, northeast Thailand.
 - The team interviewed 423 households, recorded 240 local dishes and built an online database with names and photos.
 - Community users tested the database.
-- The paper says young people cook less with older relatives, so food skills risk being lost.
-- It suggests involving youth through activities such as photovoice and workshops.
+- The paper says young people cook less with older relatives, so food skills can be lost.
+- It suggests involving young people through activities like photo projects and workshops.
 
 ## What I could use, and what would not work here
 
-> Write this paragraph in your own words. Some ideas to think about:
-> - **Could use:**
->   - A QR code at the shop that links to my website (Source 1)
->   - Short sound or video clips of the owner, only with her written yes (Source 1)
->   - Letting the owner check and update content (both)
->   - Involving young family members or customers in taking photos (Source 2)
-> - **Would not work here:**
->   - A big database of hundreds of dishes. Mae Meow is one small shop with a short menu.
->   - Local officers keeping the site updated. There is no organisation behind this shop.
->   - Four language versions. This is too much work for one student, and the owner may not be able to check them.
->   - Who will update prices after the course ends?
-
-[My paragraph:]
+From these two studies, I could use some simple ideas for Mae Meow. A QR code on the shop's table or door could link customers to my website, like the QR codes in Source 1. The owner could also check and update the information herself, because both studies say knowledge holders should control their own content. From Source 2, I could invite young family members or customers to take photos of the food, so the younger generation becomes part of keeping this knowledge. But some ideas would not work here. Source 2 built a large database of 240 dishes, but Mae Meow is one small shop with a short menu, so a simple website is enough. Source 1 says local officers should keep the platform updated, but no organisation supports this shop, so after my course nobody may update the prices or menu. Voice recordings and videos would also not work, because the owner said no to sharing her voice and face. Four language versions would be too much for one student, and the owner could not check the English, because we needed a translation app to understand each other.
